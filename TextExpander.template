@@ -1,0 +1,6 @@
+﻿# Text Expander 1.0
+# Każda linia:
+# Skrót<TAB lub spacja>Tekst
+
+RAlt+P user@example.com
+RAlt+D Dzień dobry
