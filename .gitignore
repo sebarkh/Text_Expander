@@ -1,3 +1,6 @@
 bin/
-obj/
 Installer/
+# prywatna konfiguracja użytkownika - nigdy do repozytorium
+TextExpander.txt
+*.bak
+__do_usuniecia/
