@@ -6,7 +6,7 @@ Mały program dla Windows, który po naciśnięciu skrótu klawiszowego wpisuje 
 ## Instalacja
 
 Pobierz `Text_Expander.exe` z zakładki [Releases](https://github.com/sebarkh/Text_Expander/releases) i uruchom.
-Program ma wbudowany instalator (jeden plik, ok. 75 KB) – pokaże okno, w którym wybierasz:
+Program ma wbudowany instalator (jeden plik, ok. 90 KB) – pokaże okno, w którym wybierasz:
 
 - folder instalacji (domyślnie `%LOCALAPPDATA%\Programs\Text Expander`),
 - uruchamianie przy logowaniu jako administrator – dzięki temu skróty działają także w oknach administratora,
@@ -55,7 +55,7 @@ Ctrl+Shift+F1 Pozdrawiam serdecznie
 - Autostart jako administrator (zadanie w Harmonogramie zamiast skrótu w folderze Autostart) – skróty działają w oknach administratora.
 - Ponowne podłączenie hooka klawiatury po odblokowaniu ekranu, wybudzeniu i co 10 minut.
 - Wbudowany instalator zamiast Inno Setup – jeden plik do pobrania.
-- Program przepisany od nowa: jeden plik C#, .NET Framework 4.8, ok. 75 KB zamiast 116 MB.
+- Program przepisany od nowa: jeden plik C#, .NET Framework 4.8, ok. 90 KB zamiast 116 MB.
 - Wersja 1.0 (.NET 10) jest w gałęzi `archive/v1-net10` i tagu `v1.0`.
 
 ## Budowanie
